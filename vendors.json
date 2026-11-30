@@ -1,7 +1,84 @@
 {
-"as_of": "2026-11-10",
+"as_of": "2026-11-30",
 "eob_last": "2026-08-11",
 "payments": [
+{
+"date": "2026-11-25",
+"vendor": "LifeWorx",
+"src": "Finance Plaid \u20260452",
+"amount": 1040.0,
+"desc": "IN *LIFEWORX SOUTH CAR",
+"eob_cov": 0.0,
+"open": 1040.0,
+"days": 5,
+"status": "Within 14 days"
+},
+{
+"date": "2026-11-23",
+"vendor": "Interim Healthcare",
+"src": "Synovus 9306",
+"amount": 4500.0,
+"desc": "Interim Healthca",
+"eob_cov": 0,
+"open": 4500.0,
+"days": 7,
+"status": "Within 14 days"
+},
+{
+"date": "2026-11-23",
+"vendor": "FirstLight",
+"src": "Finance Plaid \u20260452",
+"amount": 1509.23,
+"desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
+"eob_cov": 0.0,
+"open": 1509.23,
+"days": 7,
+"status": "Within 14 days"
+},
+{
+"date": "2026-11-20",
+"vendor": "Home RN",
+"src": "Synovus 9306",
+"amount": 75.0,
+"desc": "HomeRN Charlesto",
+"eob_cov": 0,
+"open": 75.0,
+"days": 10,
+"status": "Within 14 days"
+},
+{
+"date": "2026-11-16",
+"vendor": "FirstLight",
+"src": "Finance Plaid \u20260452",
+"amount": 1729.21,
+"desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
+"eob_cov": 0.0,
+"open": 1729.21,
+"days": 14,
+"status": "2\u20134 wks overdue"
+},
+{
+"date": "2026-11-13",
+"vendor": "Home RN",
+"src": "Synovus 9306",
+"amount": 175.0,
+"desc": "HomeRN Charlesto",
+"eob_cov": 0,
+"open": 175.0,
+"days": 17,
+"status": "2\u20134 wks overdue"
+},
+{
+"date": "2026-11-09",
+"vendor": "FirstLight",
+"src": "Finance Plaid \u20260452",
+"amount": 2249.92,
+"desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
+"eob_cov": 0.0,
+"open": 2249.92,
+"days": 21,
+"status": "2\u20134 wks overdue"
+},
 {
 "date": "2026-11-06",
 "vendor": "Home RN",
@@ -10,8 +87,8 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 75.0,
-"days": 4,
-"status": "Within 14 days"
+"days": 24,
+"status": "2\u20134 wks overdue"
 },
 {
 "date": "2026-11-04",
@@ -21,8 +98,8 @@
 "desc": "IN *LIFEWORX SOUTH CAR",
 "eob_cov": 0.0,
 "open": 2400.45,
-"days": 6,
-"status": "Within 14 days"
+"days": 26,
+"status": "2\u20134 wks overdue"
 },
 {
 "date": "2026-11-02",
@@ -32,8 +109,8 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 1713.39,
-"days": 8,
-"status": "Within 14 days"
+"days": 28,
+"status": "2\u20134 wks overdue"
 },
 {
 "date": "2026-10-30",
@@ -43,8 +120,8 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 225.0,
-"days": 11,
-"status": "Within 14 days"
+"days": 31,
+"status": "30+ overdue"
 },
 {
 "date": "2026-10-26",
@@ -54,8 +131,8 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 2093.13,
-"days": 15,
-"status": "2\u20134 wks overdue"
+"days": 35,
+"status": "30+ overdue"
 },
 {
 "date": "2026-10-23",
@@ -65,8 +142,8 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 75.0,
-"days": 18,
-"status": "2\u20134 wks overdue"
+"days": 38,
+"status": "30+ overdue"
 },
 {
 "date": "2026-10-19",
@@ -76,8 +153,8 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 2008.66,
-"days": 22,
-"status": "2\u20134 wks overdue"
+"days": 42,
+"status": "30+ overdue"
 },
 {
 "date": "2026-10-16",
@@ -87,8 +164,8 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 25,
-"status": "2\u20134 wks overdue"
+"days": 45,
+"status": "30+ overdue"
 },
 {
 "date": "2026-10-15",
@@ -98,8 +175,8 @@
 "desc": "IN *LIFEWORX SOUTH CAR",
 "eob_cov": 0.0,
 "open": 4656.63,
-"days": 26,
-"status": "2\u20134 wks overdue"
+"days": 46,
+"status": "30+ overdue"
 },
 {
 "date": "2026-10-12",
@@ -109,8 +186,8 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 2232.01,
-"days": 29,
-"status": "2\u20134 wks overdue"
+"days": 49,
+"status": "30+ overdue"
 },
 {
 "date": "2026-10-09",
@@ -120,7 +197,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 75.0,
-"days": 32,
+"days": 52,
 "status": "30+ overdue"
 },
 {
@@ -131,7 +208,7 @@
 "desc": "IN *LIFEWORX SOUTH CAR",
 "eob_cov": 0.0,
 "open": 480.0,
-"days": 34,
+"days": 54,
 "status": "30+ overdue"
 },
 {
@@ -142,7 +219,7 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 1894.97,
-"days": 36,
+"days": 56,
 "status": "30+ overdue"
 },
 {
@@ -153,7 +230,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 225.0,
-"days": 39,
+"days": 59,
 "status": "30+ overdue"
 },
 {
@@ -164,7 +241,7 @@
 "desc": "IN *LIFEWORX SOUTH CAR",
 "eob_cov": 0.0,
 "open": 579.0,
-"days": 42,
+"days": 62,
 "status": "30+ overdue"
 },
 {
@@ -175,7 +252,7 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 2179.63,
-"days": 43,
+"days": 63,
 "status": "30+ overdue"
 },
 {
@@ -186,7 +263,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 75.0,
-"days": 46,
+"days": 66,
 "status": "30+ overdue"
 },
 {
@@ -197,7 +274,7 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 2064.83,
-"days": 49,
+"days": 69,
 "status": "30+ overdue"
 },
 {
@@ -208,7 +285,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 53,
+"days": 73,
 "status": "30+ overdue"
 },
 {
@@ -219,7 +296,7 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 1902.02,
-"days": 57,
+"days": 77,
 "status": "30+ overdue"
 },
 {
@@ -230,7 +307,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 75.0,
-"days": 60,
+"days": 80,
 "status": "30+ overdue"
 },
 {
@@ -241,7 +318,7 @@
 "desc": "IN *LIFEWORX SOUTH CAR",
 "eob_cov": 0.0,
 "open": 4273.33,
-"days": 63,
+"days": 83,
 "status": "30+ overdue"
 },
 {
@@ -252,7 +329,7 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 1648.59,
-"days": 63,
+"days": 83,
 "status": "30+ overdue"
 },
 {
@@ -263,7 +340,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 67,
+"days": 87,
 "status": "30+ overdue"
 },
 {
@@ -274,7 +351,7 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 1357.04,
-"days": 71,
+"days": 91,
 "status": "30+ overdue"
 },
 {
@@ -285,7 +362,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 75.0,
-"days": 74,
+"days": 94,
 "status": "30+ overdue"
 },
 {
@@ -296,7 +373,7 @@
 "desc": "FIRSTLIGHT HOME CARE - MURRELLS INLE",
 "eob_cov": 0.0,
 "open": 2056.71,
-"days": 78,
+"days": 98,
 "status": "30+ overdue"
 },
 {
@@ -307,7 +384,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 81,
+"days": 101,
 "status": "30+ overdue"
 },
 {
@@ -318,7 +395,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 0.0,
 "open": 1811.49,
-"days": 84,
+"days": 104,
 "status": "30+ overdue"
 },
 {
@@ -329,7 +406,7 @@
 "desc": "HOMERN CHARLESTO",
 "eob_cov": 0,
 "open": 75.0,
-"days": 88,
+"days": 108,
 "status": "30+ overdue"
 },
 {
@@ -340,7 +417,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 0.0,
 "open": 2098.24,
-"days": 91,
+"days": 111,
 "status": "30+ overdue"
 },
 {
@@ -351,7 +428,7 @@
 "desc": "HOMERN CHARLESTO",
 "eob_cov": 0,
 "open": 175.0,
-"days": 95,
+"days": 115,
 "status": "30+ overdue"
 },
 {
@@ -362,7 +439,7 @@
 "desc": "IN *LIFEWORX SOUTH CAR",
 "eob_cov": 0.0,
 "open": 6147.33,
-"days": 95,
+"days": 115,
 "status": "30+ overdue"
 },
 {
@@ -373,7 +450,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 0.0,
 "open": 1108.3,
-"days": 98,
+"days": 118,
 "status": "30+ overdue"
 },
 {
@@ -384,7 +461,7 @@
 "desc": "BrightStar Care of Cha MOUNT PLEASAN",
 "eob_cov": 0,
 "open": 321.74,
-"days": 98,
+"days": 118,
 "status": "30+ overdue"
 },
 {
@@ -395,7 +472,7 @@
 "desc": "HOMERN CHARLESTO",
 "eob_cov": 0,
 "open": 86.96,
-"days": 102,
+"days": 122,
 "status": "30+ overdue"
 },
 {
@@ -406,7 +483,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 0.0,
 "open": 1980.24,
-"days": 105,
+"days": 125,
 "status": "30+ overdue"
 },
 {
@@ -417,7 +494,7 @@
 "desc": "HOMERN CHARLESTO",
 "eob_cov": 0,
 "open": 175.0,
-"days": 109,
+"days": 129,
 "status": "30+ overdue"
 },
 {
@@ -428,7 +505,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 0.0,
 "open": 1284.57,
-"days": 112,
+"days": 132,
 "status": "30+ overdue"
 },
 {
@@ -439,7 +516,7 @@
 "desc": "HOMERN CHARLESTO",
 "eob_cov": 0,
 "open": 75.0,
-"days": 116,
+"days": 136,
 "status": "30+ overdue"
 },
 {
@@ -450,7 +527,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 0.0,
 "open": 1977.3,
-"days": 119,
+"days": 139,
 "status": "30+ overdue"
 },
 {
@@ -461,7 +538,7 @@
 "desc": "HOMERN CHARLESTO",
 "eob_cov": 0,
 "open": 175.0,
-"days": 123,
+"days": 143,
 "status": "30+ overdue"
 },
 {
@@ -472,7 +549,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 0.0,
 "open": 2109.56,
-"days": 126,
+"days": 146,
 "status": "30+ overdue"
 },
 {
@@ -483,7 +560,7 @@
 "desc": "IN *LIFEWORX SOUTH CAR",
 "eob_cov": 9445.58,
 "open": 7895.08,
-"days": 126,
+"days": 146,
 "status": "30+ overdue"
 },
 {
@@ -494,7 +571,7 @@
 "desc": "HOMERN CHARLESTO",
 "eob_cov": 0,
 "open": 75.0,
-"days": 130,
+"days": 150,
 "status": "30+ overdue"
 },
 {
@@ -505,7 +582,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 0.0,
 "open": 1255.01,
-"days": 133,
+"days": 153,
 "status": "30+ overdue"
 },
 {
@@ -516,7 +593,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 137,
+"days": 157,
 "status": "30+ overdue"
 },
 {
@@ -527,7 +604,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 1516.53,
 "open": 279.93,
-"days": 140,
+"days": 160,
 "status": "30+ overdue"
 },
 {
@@ -538,7 +615,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 141,
+"days": 161,
 "status": "30+ overdue"
 },
 {
@@ -549,7 +626,7 @@
 "desc": "FIRSTLIGHT HOME",
 "eob_cov": 2002.22,
 "open": 0.0,
-"days": 147,
+"days": 167,
 "status": "Covered by EOB"
 },
 {
@@ -560,7 +637,7 @@
 "desc": "HOMERN CHARLESTO",
 "eob_cov": 0,
 "open": 175.0,
-"days": 151,
+"days": 171,
 "status": "30+ overdue"
 },
 {
@@ -571,7 +648,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 1546.49,
 "open": 0.0,
-"days": 154,
+"days": 174,
 "status": "Covered by EOB"
 },
 {
@@ -582,7 +659,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 158,
+"days": 178,
 "status": "30+ overdue"
 },
 {
@@ -593,7 +670,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 1805.36,
 "open": 0.0,
-"days": 161,
+"days": 181,
 "status": "Covered by EOB"
 },
 {
@@ -604,7 +681,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 165,
+"days": 185,
 "status": "30+ overdue"
 },
 {
@@ -615,7 +692,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 1629.34,
 "open": 0.0,
-"days": 167,
+"days": 187,
 "status": "Covered by EOB"
 },
 {
@@ -626,7 +703,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 172,
+"days": 192,
 "status": "30+ overdue"
 },
 {
@@ -637,7 +714,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 778.82,
 "open": 0.0,
-"days": 175,
+"days": 195,
 "status": "Covered by EOB"
 },
 {
@@ -648,7 +725,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 175.0,
-"days": 179,
+"days": 199,
 "status": "30+ overdue"
 },
 {
@@ -659,7 +736,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 891.85,
 "open": 0.0,
-"days": 182,
+"days": 202,
 "status": "Covered by EOB"
 },
 {
@@ -670,7 +747,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1333.0,
-"days": 186,
+"days": 206,
 "status": "30+ overdue"
 },
 {
@@ -681,7 +758,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 521.7,
 "open": 0.0,
-"days": 189,
+"days": 209,
 "status": "Covered by EOB"
 },
 {
@@ -692,7 +769,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1391.0,
-"days": 193,
+"days": 213,
 "status": "30+ overdue"
 },
 {
@@ -703,7 +780,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 443.18,
 "open": 0.0,
-"days": 196,
+"days": 216,
 "status": "Covered by EOB"
 },
 {
@@ -714,7 +791,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1664.8,
-"days": 200,
+"days": 220,
 "status": "30+ overdue"
 },
 {
@@ -725,7 +802,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 413.77,
 "open": 0.0,
-"days": 203,
+"days": 223,
 "status": "Covered by EOB"
 },
 {
@@ -736,7 +813,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1744.2,
-"days": 207,
+"days": 227,
 "status": "30+ overdue"
 },
 {
@@ -747,7 +824,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 232.77,
 "open": 0.0,
-"days": 210,
+"days": 230,
 "status": "Covered by EOB"
 },
 {
@@ -758,7 +835,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1786.0,
-"days": 214,
+"days": 234,
 "status": "30+ overdue"
 },
 {
@@ -769,7 +846,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1792.38,
-"days": 221,
+"days": 241,
 "status": "30+ overdue"
 },
 {
@@ -780,7 +857,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 185.0,
 "open": 0.0,
-"days": 224,
+"days": 244,
 "status": "Covered by EOB"
 },
 {
@@ -791,7 +868,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2094.17,
-"days": 228,
+"days": 248,
 "status": "30+ overdue"
 },
 {
@@ -802,7 +879,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 469.57,
 "open": 0.0,
-"days": 231,
+"days": 251,
 "status": "Covered by EOB"
 },
 {
@@ -813,7 +890,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2233.63,
-"days": 235,
+"days": 255,
 "status": "30+ overdue"
 },
 {
@@ -824,7 +901,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 751.02,
 "open": 0.0,
-"days": 238,
+"days": 258,
 "status": "Covered by EOB"
 },
 {
@@ -835,7 +912,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2106.5,
-"days": 242,
+"days": 262,
 "status": "30+ overdue"
 },
 {
@@ -846,7 +923,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 682.65,
 "open": 0.0,
-"days": 245,
+"days": 265,
 "status": "Covered by EOB"
 },
 {
@@ -857,7 +934,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2188.23,
-"days": 249,
+"days": 269,
 "status": "30+ overdue"
 },
 {
@@ -868,7 +945,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 637.32,
 "open": 0.0,
-"days": 252,
+"days": 272,
 "status": "Covered by EOB"
 },
 {
@@ -879,7 +956,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2497.0,
-"days": 256,
+"days": 276,
 "status": "30+ overdue"
 },
 {
@@ -890,7 +967,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 458.8,
 "open": 0.0,
-"days": 259,
+"days": 279,
 "status": "Covered by EOB"
 },
 {
@@ -901,7 +978,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2455.75,
-"days": 263,
+"days": 283,
 "status": "30+ overdue"
 },
 {
@@ -912,7 +989,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 729.79,
 "open": 0.0,
-"days": 265,
+"days": 285,
 "status": "Covered by EOB"
 },
 {
@@ -923,7 +1000,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2138.3,
-"days": 270,
+"days": 290,
 "status": "30+ overdue"
 },
 {
@@ -934,7 +1011,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 831.65,
 "open": 0.0,
-"days": 273,
+"days": 293,
 "status": "Covered by EOB"
 },
 {
@@ -945,7 +1022,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2296.83,
-"days": 277,
+"days": 297,
 "status": "30+ overdue"
 },
 {
@@ -956,7 +1033,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 454.93,
 "open": 0.0,
-"days": 280,
+"days": 300,
 "status": "Covered by EOB"
 },
 {
@@ -967,7 +1044,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1759.0,
-"days": 284,
+"days": 304,
 "status": "30+ overdue"
 },
 {
@@ -978,7 +1055,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 1170.72,
 "open": 0.0,
-"days": 287,
+"days": 307,
 "status": "Covered by EOB"
 },
 {
@@ -989,7 +1066,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1640.0,
-"days": 291,
+"days": 311,
 "status": "30+ overdue"
 },
 {
@@ -1000,7 +1077,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 1193.09,
 "open": 0.0,
-"days": 293,
+"days": 313,
 "status": "Covered by EOB"
 },
 {
@@ -1011,7 +1088,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1640.0,
-"days": 298,
+"days": 318,
 "status": "30+ overdue"
 },
 {
@@ -1022,7 +1099,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 1143.26,
 "open": 0.0,
-"days": 301,
+"days": 321,
 "status": "Covered by EOB"
 },
 {
@@ -1033,7 +1110,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2601.0,
-"days": 305,
+"days": 325,
 "status": "30+ overdue"
 },
 {
@@ -1044,7 +1121,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 858.31,
 "open": 0.0,
-"days": 308,
+"days": 328,
 "status": "Covered by EOB"
 },
 {
@@ -1055,7 +1132,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1920.0,
-"days": 315,
+"days": 335,
 "status": "30+ overdue"
 },
 {
@@ -1066,7 +1143,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 1573.42,
-"days": 315,
+"days": 335,
 "status": "30+ overdue"
 },
 {
@@ -1077,7 +1154,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 2076.0,
-"days": 316,
+"days": 336,
 "status": "30+ overdue"
 },
 {
@@ -1088,7 +1165,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 701.42,
-"days": 322,
+"days": 342,
 "status": "30+ overdue"
 },
 {
@@ -1099,7 +1176,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1540.0,
-"days": 326,
+"days": 346,
 "status": "30+ overdue"
 },
 {
@@ -1110,7 +1187,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 1280.8,
-"days": 329,
+"days": 349,
 "status": "30+ overdue"
 },
 {
@@ -1121,7 +1198,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 1632.0,
-"days": 333,
+"days": 353,
 "status": "30+ overdue"
 },
 {
@@ -1132,7 +1209,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 1385.34,
-"days": 336,
+"days": 356,
 "status": "30+ overdue"
 },
 {
@@ -1143,7 +1220,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 580.0,
-"days": 340,
+"days": 360,
 "status": "30+ overdue"
 },
 {
@@ -1154,7 +1231,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2675.05,
-"days": 343,
+"days": 363,
 "status": "30+ overdue"
 },
 {
@@ -1165,7 +1242,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 500.0,
-"days": 344,
+"days": 364,
 "status": "30+ overdue"
 },
 {
@@ -1176,7 +1253,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 1752.62,
-"days": 350,
+"days": 370,
 "status": "30+ overdue"
 },
 {
@@ -1187,7 +1264,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 500.0,
-"days": 354,
+"days": 374,
 "status": "30+ overdue"
 },
 {
@@ -1198,7 +1275,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2255.26,
-"days": 357,
+"days": 377,
 "status": "30+ overdue"
 },
 {
@@ -1209,7 +1286,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 400.0,
-"days": 361,
+"days": 381,
 "status": "30+ overdue"
 },
 {
@@ -1220,7 +1297,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 1980.0,
-"days": 363,
+"days": 383,
 "status": "30+ overdue"
 },
 {
@@ -1231,7 +1308,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 510.0,
-"days": 368,
+"days": 388,
 "status": "30+ overdue"
 },
 {
@@ -1242,7 +1319,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2066.26,
-"days": 371,
+"days": 391,
 "status": "30+ overdue"
 },
 {
@@ -1253,7 +1330,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 400.0,
-"days": 375,
+"days": 395,
 "status": "30+ overdue"
 },
 {
@@ -1264,7 +1341,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2239.13,
-"days": 378,
+"days": 398,
 "status": "30+ overdue"
 },
 {
@@ -1275,7 +1352,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2610.54,
-"days": 385,
+"days": 405,
 "status": "30+ overdue"
 },
 {
@@ -1286,7 +1363,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 200.0,
-"days": 389,
+"days": 409,
 "status": "30+ overdue"
 },
 {
@@ -1297,7 +1374,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2403.49,
-"days": 391,
+"days": 411,
 "status": "30+ overdue"
 },
 {
@@ -1308,7 +1385,7 @@
 "desc": "HomeRN Charlesto",
 "eob_cov": 0,
 "open": 200.0,
-"days": 396,
+"days": 416,
 "status": "30+ overdue"
 },
 {
@@ -1319,7 +1396,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2584.8,
-"days": 399,
+"days": 419,
 "status": "30+ overdue"
 },
 {
@@ -1330,7 +1407,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2626.13,
-"days": 406,
+"days": 426,
 "status": "30+ overdue"
 },
 {
@@ -1341,7 +1418,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2730.98,
-"days": 413,
+"days": 433,
 "status": "30+ overdue"
 },
 {
@@ -1352,7 +1429,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 2623.35,
-"days": 420,
+"days": 440,
 "status": "30+ overdue"
 },
 {
@@ -1363,7 +1440,7 @@
 "desc": "FirstLight Home",
 "eob_cov": 0,
 "open": 3079.99,
-"days": 427,
+"days": 447,
 "status": "30+ overdue"
 }
 ],
@@ -1527,6 +1604,54 @@
 ],
 "deps": [
 {
+"date": "2026-11-27",
+"amount": 2165.47,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
+"date": "2026-11-27",
+"amount": 1648.9,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
+"date": "2026-11-27",
+"amount": 1632.4,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
+"date": "2026-11-27",
+"amount": 685.32,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
+"date": "2026-11-27",
+"amount": 175.0,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
+"date": "2026-11-27",
+"amount": 75.0,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
+"date": "2026-11-25",
+"amount": 225.0,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
+"date": "2026-11-09",
+"amount": 24972.36,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
 "date": "2026-11-09",
 "amount": 2014.56,
 "pending": false,
@@ -1540,19 +1665,13 @@
 },
 {
 "date": "2026-11-09",
-"amount": 75.0,
-"pending": false,
-"desc": "John Hancock Financial"
-},
-{
-"date": "2026-11-09",
-"amount": 24972.36,
-"pending": false,
-"desc": "John Hancock Financial"
-},
-{
-"date": "2026-11-09",
 "amount": 175.0,
+"pending": false,
+"desc": "John Hancock Financial"
+},
+{
+"date": "2026-11-09",
+"amount": 75.0,
 "pending": false,
 "desc": "John Hancock Financial"
 },
@@ -1582,13 +1701,13 @@
 },
 {
 "date": "2026-10-15",
-"amount": 225.0,
+"amount": 2097.82,
 "pending": false,
 "desc": "John Hancock Financial"
 },
 {
 "date": "2026-10-15",
-"amount": 2097.82,
+"amount": 225.0,
 "pending": false,
 "desc": "John Hancock Financial"
 },
@@ -1600,377 +1719,377 @@
 },
 {
 "date": "2026-10-05",
-"amount": 1824.03,
+"amount": 1947.72,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK (John Hancock Financial)"
 },
 {
 "date": "2026-10-05",
-"amount": 1947.72,
+"amount": 1824.03,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK (John Hancock Financial)"
 },
 {
 "date": "2026-09-16",
 "amount": 1583.41,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-09-16",
 "amount": 1292.9,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-09-14",
 "amount": 1979.51,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-09-10",
 "amount": 2084.59,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-09-08",
 "amount": 1804.89,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-08-31",
 "amount": 2098.24,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-08-26",
 "amount": 312.36,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-08-24",
 "amount": 1108.3,
 "pending": false,
-"desc": "John Hancock Financial"
-},
-{
-"date": "2026-08-13",
-"amount": 3404.92,
-"pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-08-13",
 "amount": 6040.66,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
+},
+{
+"date": "2026-08-13",
+"amount": 3404.92,
+"pending": false,
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-08-13",
 "amount": 1980.24,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-08-07",
 "amount": 1273.57,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-08-06",
 "amount": 6280.0,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-08-03",
 "amount": 1974.55,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-07-27",
 "amount": 2109.56,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-07-15",
 "amount": 1250.94,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-07-09",
 "amount": 1731.34,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-07-01",
 "amount": 2002.22,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-06-26",
 "amount": 296.15,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-06-15",
 "amount": 1782.48,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-06-01",
 "amount": 778.82,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-05-26",
 "amount": 891.85,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-05-18",
 "amount": 521.7,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-05-06",
 "amount": 443.18,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-04-30",
 "amount": 413.77,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-04-24",
 "amount": 232.77,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-04-09",
 "amount": 185.0,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-04-03",
 "amount": 469.57,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-03-30",
 "amount": 725.72,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-03-30",
 "amount": 682.65,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-03-20",
 "amount": 637.32,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-03-09",
 "amount": 458.8,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-03-04",
 "amount": 729.79,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-02-27",
 "amount": 831.65,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-02-23",
 "amount": 443.93,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-02-09",
 "amount": 1170.72,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-02-04",
 "amount": 1171.09,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-01-28",
 "amount": 1143.26,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-01-22",
 "amount": 858.31,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-01-12",
 "amount": 1573.42,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-01-07",
 "amount": 673.92,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 },
 {
 "date": "2026-01-02",
 "amount": 1280.8,
 "pending": false,
-"desc": "John Hancock Financial"
+"desc": "JOHN HANCOCK"
 }
 ],
 "summary": {
 "All": {
-"paid_n": 95,
-"paid": 131626.65,
+"paid_n": 102,
+"paid": 142905.01,
 "eob_n": 26,
 "eob": 30793.72,
 "eob_last": "2026-08-11",
-"un_n": 72,
-"un": 100832.93,
-"od30_n": 62,
-"od30": 85178.66,
+"un_n": 79,
+"un": 112111.29,
+"od30_n": 69,
+"od30": 96644.09,
 "od2_n": 6,
-"od2": 11240.43,
+"od2": 8342.97,
 "in14_n": 4,
-"in14": 4413.84,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 7124.23,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
 },
 "Home RN": {
-"paid_n": 44,
-"paid": 39023.75,
+"paid_n": 46,
+"paid": 39273.75,
 "eob_n": 0,
 "eob": 0,
 "eob_last": null,
-"un_n": 44,
-"un": 39023.75,
-"od30_n": 40,
-"od30": 38473.75,
+"un_n": 46,
+"un": 39273.75,
+"od30_n": 43,
+"od30": 38948.75,
 "od2_n": 2,
 "od2": 250.0,
-"in14_n": 2,
-"in14": 300.0,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14_n": 1,
+"in14": 75.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
 },
 "FirstLight": {
-"paid_n": 43,
-"paid": 56403.76,
+"paid_n": 46,
+"paid": 61892.12,
 "eob_n": 24,
 "eob": 21348.14,
 "eob_last": "2026-08-11",
-"un_n": 20,
-"un": 35055.62,
-"od30_n": 16,
-"od30": 27008.43,
+"un_n": 23,
+"un": 40543.98,
+"od30_n": 19,
+"od30": 33342.23,
 "od2_n": 3,
-"od2": 6333.8,
+"od2": 5692.52,
 "in14_n": 1,
-"in14": 1713.39,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 1509.23,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
 },
 "LifeWorx": {
-"paid_n": 7,
-"paid": 35877.4,
+"paid_n": 8,
+"paid": 36917.4,
 "eob_n": 2,
 "eob": 9445.58,
 "eob_last": "2026-08-11",
-"un_n": 7,
-"un": 26431.82,
-"od30_n": 5,
-"od30": 19374.74,
+"un_n": 8,
+"un": 27471.82,
+"od30_n": 6,
+"od30": 24031.37,
 "od2_n": 1,
-"od2": 4656.63,
+"od2": 2400.45,
 "in14_n": 1,
-"in14": 2400.45,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 1040.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
 },
 "BrightStar": {
 "paid_n": 1,
@@ -1986,129 +2105,156 @@
 "od2": 0,
 "in14_n": 0,
 "in14": 0,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
+},
+"Interim Healthcare": {
+"paid_n": 1,
+"paid": 4500.0,
+"eob_n": 0,
+"eob": 0,
+"eob_last": null,
+"un_n": 1,
+"un": 4500.0,
+"od30_n": 0,
+"od30": 0,
+"od2_n": 0,
+"od2": 0,
+"in14_n": 1,
+"in14": 4500.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
+"jh_pending": 0,
+"jh_n": 63,
+"jh_pending_n": 0,
+"gap_vs_paid": 34724.7,
+"plan": 10133,
+"months": 11,
+"cap": 108803,
+"cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
+"eligible": 622.69,
+"all_paid": 142905.01
 }
 },
 "summary_by_year": {
 "2026": {
 "All": {
-"paid_n": 95,
-"paid": 131626.65,
+"paid_n": 102,
+"paid": 142905.01,
 "eob_n": 26,
 "eob": 30793.72,
 "eob_last": "2026-08-11",
-"un_n": 72,
-"un": 100832.93,
-"od30_n": 62,
-"od30": 85178.66,
+"un_n": 79,
+"un": 112111.29,
+"od30_n": 69,
+"od30": 96644.09,
 "od2_n": 6,
-"od2": 11240.43,
+"od2": 8342.97,
 "in14_n": 4,
-"in14": 4413.84,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 7124.23,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
 },
 "Home RN": {
-"paid_n": 44,
-"paid": 39023.75,
+"paid_n": 46,
+"paid": 39273.75,
 "eob_n": 0,
 "eob": 0,
 "eob_last": null,
-"un_n": 44,
-"un": 39023.75,
-"od30_n": 40,
-"od30": 38473.75,
+"un_n": 46,
+"un": 39273.75,
+"od30_n": 43,
+"od30": 38948.75,
 "od2_n": 2,
 "od2": 250.0,
-"in14_n": 2,
-"in14": 300.0,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14_n": 1,
+"in14": 75.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
 },
 "FirstLight": {
-"paid_n": 43,
-"paid": 56403.76,
+"paid_n": 46,
+"paid": 61892.12,
 "eob_n": 24,
 "eob": 21348.14,
 "eob_last": "2026-08-11",
-"un_n": 20,
-"un": 35055.62,
-"od30_n": 16,
-"od30": 27008.43,
+"un_n": 23,
+"un": 40543.98,
+"od30_n": 19,
+"od30": 33342.23,
 "od2_n": 3,
-"od2": 6333.8,
+"od2": 5692.52,
 "in14_n": 1,
-"in14": 1713.39,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 1509.23,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
 },
 "LifeWorx": {
-"paid_n": 7,
-"paid": 35877.4,
+"paid_n": 8,
+"paid": 36917.4,
 "eob_n": 2,
 "eob": 9445.58,
 "eob_last": "2026-08-11",
-"un_n": 7,
-"un": 26431.82,
-"od30_n": 5,
-"od30": 19374.74,
+"un_n": 8,
+"un": 27471.82,
+"od30_n": 6,
+"od30": 24031.37,
 "od2_n": 1,
-"od2": 4656.63,
+"od2": 2400.45,
 "in14_n": 1,
-"in14": 2400.45,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 1040.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
 },
 "BrightStar": {
 "paid_n": 1,
@@ -2124,128 +2270,155 @@
 "od2": 0,
 "in14_n": 0,
 "in14": 0,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 30053.43,
+"gap_vs_paid": 34724.7,
 "plan": 10133,
 "months": 11,
 "cap": 108803,
 "cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
-"eligible": 7229.78,
-"all_paid": 131626.65
+"eligible": 622.69,
+"all_paid": 142905.01
+},
+"Interim Healthcare": {
+"paid_n": 1,
+"paid": 4500.0,
+"eob_n": 0,
+"eob": 0,
+"eob_last": null,
+"un_n": 1,
+"un": 4500.0,
+"od30_n": 0,
+"od30": 0,
+"od2_n": 0,
+"od2": 0,
+"in14_n": 1,
+"in14": 4500.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
+"jh_pending": 0,
+"jh_n": 63,
+"jh_pending_n": 0,
+"gap_vs_paid": 34724.7,
+"plan": 10133,
+"months": 11,
+"cap": 108803,
+"cap_detail": "10 mo at $9,867 + 1 mo at $10,133",
+"eligible": 622.69,
+"all_paid": 142905.01
 }
 },
 "All": {
 "All": {
-"paid_n": 124,
-"paid": 178653.23,
+"paid_n": 131,
+"paid": 189931.59,
 "eob_n": 26,
 "eob": 30793.72,
 "eob_last": "2026-08-11",
-"un_n": 101,
-"un": 147859.51,
-"od30_n": 91,
-"od30": 132205.24,
+"un_n": 108,
+"un": 159137.87,
+"od30_n": 98,
+"od30": 143670.67,
 "od2_n": 6,
-"od2": 11240.43,
+"od2": 8342.97,
 "in14_n": 4,
-"in14": 4413.84,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 7124.23,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 77080.01,
+"gap_vs_paid": 81751.28,
 "plan": 10133,
 "months": 15,
 "cap": 148271,
 "cap_detail": "14 mo at $9,867 + 1 mo at $10,133",
-"eligible": 46697.78,
-"all_paid": 178653.23
+"eligible": 40090.69,
+"all_paid": 189931.59
 },
 "Home RN": {
-"paid_n": 56,
-"paid": 49481.75,
+"paid_n": 58,
+"paid": 49731.75,
 "eob_n": 0,
 "eob": 0,
 "eob_last": null,
-"un_n": 56,
-"un": 49481.75,
-"od30_n": 52,
-"od30": 48931.75,
+"un_n": 58,
+"un": 49731.75,
+"od30_n": 55,
+"od30": 49406.75,
 "od2_n": 2,
 "od2": 250.0,
-"in14_n": 2,
-"in14": 300.0,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14_n": 1,
+"in14": 75.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 77080.01,
+"gap_vs_paid": 81751.28,
 "plan": 10133,
 "months": 15,
 "cap": 148271,
 "cap_detail": "14 mo at $9,867 + 1 mo at $10,133",
-"eligible": 46697.78,
-"all_paid": 178653.23
+"eligible": 40090.69,
+"all_paid": 189931.59
 },
 "FirstLight": {
-"paid_n": 60,
-"paid": 92972.34,
+"paid_n": 63,
+"paid": 98460.7,
 "eob_n": 24,
 "eob": 21348.14,
 "eob_last": "2026-08-11",
-"un_n": 37,
-"un": 71624.2,
-"od30_n": 33,
-"od30": 63577.01,
+"un_n": 40,
+"un": 77112.56,
+"od30_n": 36,
+"od30": 69910.81,
 "od2_n": 3,
-"od2": 6333.8,
+"od2": 5692.52,
 "in14_n": 1,
-"in14": 1713.39,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 1509.23,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 77080.01,
+"gap_vs_paid": 81751.28,
 "plan": 10133,
 "months": 15,
 "cap": 148271,
 "cap_detail": "14 mo at $9,867 + 1 mo at $10,133",
-"eligible": 46697.78,
-"all_paid": 178653.23
+"eligible": 40090.69,
+"all_paid": 189931.59
 },
 "LifeWorx": {
-"paid_n": 7,
-"paid": 35877.4,
+"paid_n": 8,
+"paid": 36917.4,
 "eob_n": 2,
 "eob": 9445.58,
 "eob_last": "2026-08-11",
-"un_n": 7,
-"un": 26431.82,
-"od30_n": 5,
-"od30": 19374.74,
+"un_n": 8,
+"un": 27471.82,
+"od30_n": 6,
+"od30": 24031.37,
 "od2_n": 1,
-"od2": 4656.63,
+"od2": 2400.45,
 "in14_n": 1,
-"in14": 2400.45,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"in14": 1040.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 77080.01,
+"gap_vs_paid": 81751.28,
 "plan": 10133,
 "months": 15,
 "cap": 148271,
 "cap_detail": "14 mo at $9,867 + 1 mo at $10,133",
-"eligible": 46697.78,
-"all_paid": 178653.23
+"eligible": 40090.69,
+"all_paid": 189931.59
 },
 "BrightStar": {
 "paid_n": 1,
@@ -2261,18 +2434,45 @@
 "od2": 0,
 "in14_n": 0,
 "in14": 0,
-"jh_in": 101573.22,
-"jh_posted": 101573.22,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
 "jh_pending": 0,
-"jh_n": 56,
+"jh_n": 63,
 "jh_pending_n": 0,
-"gap_vs_paid": 77080.01,
+"gap_vs_paid": 81751.28,
 "plan": 10133,
 "months": 15,
 "cap": 148271,
 "cap_detail": "14 mo at $9,867 + 1 mo at $10,133",
-"eligible": 46697.78,
-"all_paid": 178653.23
+"eligible": 40090.69,
+"all_paid": 189931.59
+},
+"Interim Healthcare": {
+"paid_n": 1,
+"paid": 4500.0,
+"eob_n": 0,
+"eob": 0,
+"eob_last": null,
+"un_n": 1,
+"un": 4500.0,
+"od30_n": 0,
+"od30": 0,
+"od2_n": 0,
+"od2": 0,
+"in14_n": 1,
+"in14": 4500.0,
+"jh_in": 108180.31,
+"jh_posted": 108180.31,
+"jh_pending": 0,
+"jh_n": 63,
+"jh_pending_n": 0,
+"gap_vs_paid": 81751.28,
+"plan": 10133,
+"months": 15,
+"cap": 148271,
+"cap_detail": "14 mo at $9,867 + 1 mo at $10,133",
+"eligible": 40090.69,
+"all_paid": 189931.59
 }
 },
 "2025": {
@@ -2385,6 +2585,33 @@
 "all_paid": 47026.58
 },
 "BrightStar": {
+"paid_n": 0,
+"paid": 0,
+"eob_n": 0,
+"eob": 0,
+"eob_last": null,
+"un_n": 0,
+"un": 0,
+"od30_n": 0,
+"od30": 0,
+"od2_n": 0,
+"od2": 0,
+"in14_n": 0,
+"in14": 0,
+"jh_in": 0,
+"jh_posted": 0,
+"jh_pending": 0,
+"jh_n": 0,
+"jh_pending_n": 0,
+"gap_vs_paid": 47026.58,
+"plan": 9867,
+"months": 4,
+"cap": 39468,
+"cap_detail": "4 mo at $9,867",
+"eligible": 39468,
+"all_paid": 47026.58
+},
+"Interim Healthcare": {
 "paid_n": 0,
 "paid": 0,
 "eob_n": 0,
